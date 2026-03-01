@@ -1,0 +1,9 @@
+Metric,Value,Unit,Description,Source
+H2_Energy_Loss_Range_Min,0.55,Ratio,Minimum energy loss in H2 import chain,Section 7.5
+H2_Energy_Loss_Range_Max,0.60,Ratio,Maximum energy loss in H2 import chain,Section 7.5
+Legacy_H2_Efficiency,0.33,Ratio,Efficiency of legacy H2 loop,Figure 7.1
+MCP_Optimized_H2_Efficiency,0.52,Ratio,Efficiency of MCP-optimized H2 loop,Figure 7.1
+Transoceanic_Drain_Legacy,0.42,Ratio,Energy retained in legacy transoceanic H2 chain,Figure 7.2
+Transoceanic_Drain_MCP_Optimized,0.58,Ratio,Energy retained in MCP-optimized transoceanic H2 chain,Figure 7.2
+Transoceanic_Drain_Protocol_Dividend,0.16,Ratio,Efficiency gain via Agentic Heat-Integration,Figure 7.2
+H2_Ready_Retrofit_Cost,45,€ Million,Cost of H2-ready plant retrofit,Section 7.6
