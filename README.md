@@ -2,11 +2,16 @@
 
 **Chapter 7 Verification System: The Hydrogen Mirage — How the Protocol Turns the Expensive Hope into Sovereign Molecular Backup**
 
-This repository is the definitive computational companion to Chapter 7 of Vincenzo Grimaldi’s *The Renewables Migration* (March 21, 2026). It operationalizes the book’s pivotal molecular chapter: the precise moment the €1.45 trillion Energiewende receipt is reconciled at the strategic-reserve level — transforming the hydrogen mirage, volumetric trap, transoceanic drain, and expensive hope into sovereign molecular command through MCP-enabled molecular arbitrage.
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-blue)](https://www.python.org/)
 
-The 03:17 narrative thread (the night the sun almost stopped) continues its journey here. Every preceding chapter’s infrastructure foundation — the €700 billion U-Turn, the €580 billion crowdfunded empire, the €320 billion copper arteries, solar subsidies, and Dunkelflaute resilience — now converges on Germany’s molecular backup strategy. Electrolyzers and hydrogen infrastructure shift from costly imported hopes to intelligent, protocol-governed strategic reserves. This proof engine mathematically verifies the hydrogen efficiency loops, molecular arbitrage models, the 16% transoceanic protocol dividend, AHP/AMP frameworks, and the 2030 Sovereign Molecular Command verdict, delivering production-ready code for developers and system integrators to embed MCP intelligence into live hydrogen architectures.
+This repository is the **official computational companion** to Chapter 7 of Vincenzo Grimaldi’s *The Renewables Migration* (March 21, 2026). It mathematically verifies the pivotal molecular transformation at 03:48 — the exact moment the €1.45 trillion Energiewende receipt is reconciled at the strategic-reserve level. The proof engine turns the hydrogen mirage, volumetric trap, transoceanic drain, and expensive hope into sovereign molecular command through MCP-enabled molecular arbitrage.
 
-## Quick Start: Verify Molecular Sovereignty in Under 60 Seconds
+The 03:17 narrative thread continues here. Every preceding chapter’s infrastructure foundation — the €700 billion U-Turn, the €580 billion crowdfunded empire, the €320 billion copper arteries, solar subsidies, and Dunkelflaute resilience — now converges on Germany’s molecular backup strategy. Electrolyzers and hydrogen infrastructure shift from costly imported hopes to intelligent, protocol-governed strategic reserves. This production-ready codebase delivers verifiable hydrogen efficiency loops, molecular arbitrage models, the 16 % transoceanic protocol dividend, AHP/AMP frameworks, and the 2030 Sovereign Molecular Command verdict for developers and system integrators to embed MCP intelligence into live hydrogen architectures.
+
+---
+
+## Quick Start — Verify Molecular Sovereignty in < 60 Seconds
 
 ```bash
 git clone https://github.com/iceccarelli/Renewables_Migration_Chapter7_Proof_Engine.git
@@ -14,102 +19,124 @@ cd Renewables_Migration_Chapter7_Proof_Engine
 pip install -r requirements.txt
 ```
 
-### Automated Verification
+### Run the Full Verification Suite
 ```bash
 python -m pytest tests/ -v --durations=0
 ```
-All 59 tests validate exact book figures (Appendix A), cumulative Scmd updates through Chapter 7, hydrogen energy losses (55–60% import chain), legacy H₂ loop efficiency (33%), MCP-optimized efficiency (52%), transoceanic drain retention (42% → 58%), 16% protocol dividend, and €45 million H₂-ready retrofit costs. A failing test immediately flags any deviation from the published sovereign audit.
+All **59 tests** pass against the exact book figures (Appendix A), cumulative Scmd updates through Chapter 7, hydrogen energy losses (55–60 % import chain), legacy H₂ loop efficiency (33 %), MCP-optimized efficiency (52 %), transoceanic drain retention (42 % → 58 %), 16 % protocol dividend, and €45 million H₂-ready retrofit costs.
 
-### Interactive Exploration
+### Launch the Interactive Dashboard
 ```bash
 streamlit run dashboard/main_interactive.py
 ```
-Open the browser-based dashboard. Toggle “Book Reference Mode” to overlay exact page citations (Chapter 7.1–7.4) and live calculations side-by-side.
+Open `http://localhost:8501`. Toggle **“Book Reference Mode”** to see live calculations side-by-side with exact page citations from Chapter 7.1–7.4.
 
-## The Sovereign Verification Path
+---
 
-The following diagram maps the complete travel path through the proof engine, mirroring the book’s chapter progression and culminating in Chapter 7’s conversion of the hydrogen mirage into sovereign molecular backup:
+## Navigation Sketches — How to Travel Through the Proof Engine
+
+### 1. The 03:48 Event Flow (Hydrogen Mirage Continuation of the 03:17 Thread)
+
+```mermaid
+sequenceDiagram
+    participant Grid as 50Hertz Control Room
+    participant H2 as Hydrogen Mirage
+    participant Protocol as MCP + AHP/AMP
+    participant Reserve as Molecular Backup
+    Grid->>H2: 03:48 — Frequency stable at 49.98 Hz
+    H2-->>Grid: Volumetric trap & transoceanic drain active
+    Note over H2,Reserve: Expensive imported hope
+    Grid->>Protocol: MCP interfaces live (Jan 2026 reforms)
+    Protocol->>Reserve: Molecular arbitrage & strategic reserves
+    Reserve-->>Protocol: 16 % protocol dividend unlocked
+    Protocol-->>Grid: Hope → Sovereign molecular command
+    Note over Grid,Protocol: +4.1 Scmd points recovered
+```
+
+### 2. Hydrogen Mirage Pivot Hierarchy (Chapter 7.1–7.4)
+
+```mermaid
+flowchart TD
+    A[Hydrogen Mirage\nExpensive Hope] --> B["Volumetric Trap Escape\nMolecular Arbitrage"]
+    B --> C["Transoceanic Drain Recovery\n16 % protocol dividend"]
+    C --> D["AHP/AMP Frameworks\nAgentic molecular reserves"]
+    D --> E["Sovereign Molecular Command\n2030 Verdict"]
+    style A fill:#93c5fd,stroke:#1e40af
+    style E fill:#166534,stroke:#4ade80
+```
+
+### 3. Sovereign Verification Path (Full Chapter 7 Journey)
 
 ```mermaid
 graph TD
-    A[Introduction & Scmd Definition<br/>€1.45T Receipt] 
-    --> B[Ch 1: 03:17 Crisis<br/>Inertia Gap & ΦMCP Damping]
-    B --> C[Ch 2-4: U-Turn + Copper Arteries<br/>PDAR & Dynamic Line Rating]
-    C --> D[Ch 5-6: Solar & Dunkelflaute<br/>Negative-Price Arbitrage & Virtual Storage]
-    D --> E[Ch 7: Hydrogen Mirage<br/>Volumetric Trap → Sovereign Molecular Backup]
-    
-    E --> F[Core Verification Layer<br/>chapter7_core.py]
-    F --> G[Hydrogen Efficiency & Molecular Arbitrage Simulator]
-    G --> H[Transoceanic Drain Recovery Prover]
-    H --> I[AHP/AMP Framework Explorer]
-    I --> J[Protocol Dividend & Retrofit Optimizer]
-    J --> K[2030 Sovereign Molecular Command Horizon]
-    
-    subgraph Production Integrator Tools
-        L[Automated Tests]
-        M[Streamlit Dashboard]
-        N[Jupyter Repro Notebooks]
-        O[Figure Export & Data API]
-    end
-    
-    style E fill:#1e3a8a,stroke:#60a5fa
-    style K fill:#166534,stroke:#4ade80
+    A[Introduction & Scmd Definition<br/>€1.45T Receipt] --> B[Ch 1: 03:17 Crisis<br/>Inertia Gap & ΦMCP Damping]
+    B --> C[Ch 2-6: U-Turn + Arteries + Silicon + Dunkelflaute<br/>PDAR & Autonomous Resilience]
+    C --> D[Ch 7: Hydrogen Mirage<br/>Expensive Hope → Sovereign Molecular Backup]
+    D --> E[Core Verification Layer<br/>chapter7_core.py]
+    E --> F[Hydrogen Efficiency & Molecular Arbitrage Simulator]
+    F --> G[Transoceanic Drain Recovery Prover]
+    G --> H[AHP/AMP Framework Explorer]
+    H --> I[Protocol Dividend & Retrofit Optimizer]
+    I --> J[2030 Sovereign Molecular Command Horizon]
+    J --> K[Production Integrator Tools<br/>Tests • Dashboard • Notebooks]
+    style D fill:#93c5fd,stroke:#1e40af
+    style J fill:#166534,stroke:#4ade80
 ```
 
-This path is both navigational and conceptual: every node is a runnable module. Developers can enter at any chapter and trace the cumulative Scmd recovery to Chapter 7’s verdict — from expensive imported hope to sovereign molecular command.
+These three diagrams give you immediate visual orientation — from the exact 03:48 continuation, through the hydrogen pivot layers, to the complete verification journey that turns the hydrogen mirage into sovereign molecular command.
 
-## Repository Architecture for Professional Integration
+---
+
+## Repository Architecture
 
 ```
 Renewables_Migration_Chapter7_Proof_Engine/
 ├── core/
-│   ├── equations.py              # Hydrogen efficiency loops, molecular arbitrage, protocol dividend (16%), AHP/AMP metrics
-│   ├── molecular_simulator.py    # H₂ loop efficiency (33% → 52%) & volumetric models
-│   └── arbitrage_optimizer.py    # Transoceanic drain retention & retrofit cost models (€45M)
+│ ├── equations.py # Hydrogen efficiency loops, molecular arbitrage, protocol dividend (16%), AHP/AMP metrics
+│ ├── molecular_simulator.py # H₂ loop efficiency (33% → 52%) & volumetric models
+│ └── arbitrage_optimizer.py # Transoceanic drain retention & retrofit cost models (€45M)
 ├── dashboard/
-│   └── main_interactive.py       # Streamlit UI with 6 synchronized tabs
+│ └── main_interactive.py # Streamlit UI (6 synchronized tabs)
 ├── verification/
-│   ├── test_book_numbers.py      # Pytest suite (fails if any Appendix A value mismatches)
-│   └── validate_manifold.py      # Cumulative Scmd tracking through Chapter 7
+│ ├── test_book_numbers.py # 59 pytest cases tied to Appendix A
+│ └── validate_manifold.py # Cumulative Scmd tracking through Chapter 7
 ├── data/
-│   ├── book_numbers.csv          # Exact book values (55–60% import loss, legacy 33%, MCP 52%, 42%→58% retention, etc.)
-│   └── appendix_a_extract.csv    # Triangulated from Appendix A
+│ ├── book_numbers.csv # Exact figures from Chapter 7 & Appendix A
+│ └── appendix_a_extract.csv
 ├── notebooks/
-│   └── 01_prove_chapter7.ipynb   # Step-by-step proof with interactive sliders
+│ └── 01_prove_chapter7.ipynb # Interactive proof with sliders
 ├── visualizations/
-│   ├── hydrogen_efficiency_loops.png
-│   ├── transoceanic_drain_recovery.png
-│   └── molecular_command_projection.png
+│ ├── hydrogen_efficiency_loops.png
+│ ├── transoceanic_drain_recovery.png
+│ ├── molecular_command_projection.png
+│ └── defense_hierarchy.png
 ├── requirements.txt
 ├── LICENSE (MIT)
 └── README.md
 ```
 
-## Dashboard Modules — Direct Mapping to Chapter 7 Sections
+---
 
-- **Hydrogen Efficiency & Molecular Arbitrage Simulator**: Reproduces the legacy 33% vs. MCP-optimized 52% loops and volumetric trap escape (Chapter 7.1–7.2).
-- **Transoceanic Drain Recovery Prover**: Verifies the 42% → 58% retained energy and 16% protocol dividend (Chapter 7.3).
-- **AHP/AMP Framework Explorer**: Full implementation and visualization of the Autonomous Hydrogen Protocol and Arbitrage Molecular Protocol frameworks.
-- **Protocol Dividend & Retrofit Optimizer**: Real-time €45 million retrofit modeling and molecular backup valuation (Chapter 7.2).
-- **Sovereign Molecular Command Horizon**: 2030 projections showing the final verdict — from expensive hope to sovereign molecular reserves (Chapter 7.4).
-- **Book Data Export**: One-click CSV matching Appendix A for external policy or regulatory analysis.
+## Dashboard Modules — Direct Mapping to Chapter 7
+
+| Tab                              | Chapter Section | What You Can Do |
+|----------------------------------|-----------------|-----------------|
+| **Hydrogen Efficiency & Molecular Arbitrage** | 7.1–7.2     | Reproduces legacy 33 % vs. MCP-optimized 52 % loops |
+| **Transoceanic Drain Recovery**  | 7.3             | Verifies 42 % → 58 % retained energy and 16 % dividend |
+| **AHP/AMP Framework Explorer**   | 7.2             | Full Autonomous & Arbitrage Molecular Protocol modelling |
+| **Protocol Dividend & Retrofit Optimizer** | 7.2       | Real-time €45 million retrofit modeling |
+| **Sovereign Molecular Command Horizon** | 7.4       | 2030 verdict — from expensive hope to sovereign reserves |
+| **Book Data Export**             | 7.4             | One-click CSV matching Appendix A |
+
+---
 
 ## Technical Integration Philosophy
 
-The codebase is engineered to the same standards the book demands of the grid: modular, sovereign, and verifiable. All simulations respect the extended swing equation (Appendix A.9) with the ΦMCP damping term and embed the full AHP/AMP frameworks at the molecular level. Data sovereignty is enforced by design — no external calls leave the local environment. The architecture is deliberately extensible: integrators can connect live MCP interfaces (Anthropic/Linux Foundation standard) to replace synthetic hydrogen data with real electrolyzer and storage telemetry.
+The codebase mirrors the same engineering standards the book demands of the grid: **modular, sovereign, and verifiable**. All simulations use the precise extended swing equation from Appendix A.9, with ΦMCP damping and the full AHP/AMP frameworks at the molecular level. No external API calls — full data sovereignty by design. Ready for live MCP connectors (Anthropic/Linux Foundation standard) to replace synthetic hydrogen data with real electrolyzer and storage telemetry.
 
-This is not a visualization tool. It is the executable bridge that proves the book’s engineering blueprint has already turned the hydrogen mirage into sovereign molecular command.
-
-## For Energy System Integrators and Developers
-
-Whether you are modeling national hydrogen strategies, building agentic molecular storage platforms, or advising policymakers on import independence, this repository provides:
-- Reproducible proofs tied to published figures and equations
-- Production-grade modules ready for field deployment
-- Open MIT licensing for unrestricted commercial and research use
-
-Contributions that extend AHP/AMP frameworks, deepen molecular arbitrage models, or add real-time MCP connectors for electrolyzers are actively welcomed.
+This is the **executable bridge** that proves the book’s blueprint has already turned the hydrogen mirage into sovereign molecular command.
 
 ---
 
 **Part of The Renewables Migration Technical Ecosystem**  
-From the €1.45 trillion receipt to sovereign molecular backup — verified, executable, and ready for integration.
+From the €1.45 trillion receipt to sovereign molecular backup — the 03:17 thread continues here. Verified.
