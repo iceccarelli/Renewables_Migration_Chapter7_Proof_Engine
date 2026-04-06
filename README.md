@@ -5,10 +5,6 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-blue)](https://www.python.org/)
 
-This repository is the **official computational companion** to Chapter 7 of Vincenzo Grimaldi’s *The Renewables Migration* (March 21, 2026). It mathematically verifies the pivotal molecular transformation at 03:48 — the exact moment the €1.45 trillion Energiewende receipt is reconciled at the strategic-reserve level. The proof engine turns the hydrogen mirage, volumetric trap, transoceanic drain, and expensive hope into sovereign molecular command through MCP-enabled molecular arbitrage.
-
-The 03:17 narrative thread continues here. Every preceding chapter’s infrastructure foundation — the €700 billion U-Turn, the €580 billion crowdfunded empire, the €320 billion copper arteries, solar subsidies, and Dunkelflaute resilience — now converges on Germany’s molecular backup strategy. Electrolyzers and hydrogen infrastructure shift from costly imported hopes to intelligent, protocol-governed strategic reserves. This production-ready codebase delivers verifiable hydrogen efficiency loops, molecular arbitrage models, the 16 % transoceanic protocol dividend, AHP/AMP frameworks, and the 2030 Sovereign Molecular Command verdict for developers and system integrators to embed MCP intelligence into live hydrogen architectures.
-
 ---
 
 ## Quick Start — Verify Molecular Sovereignty in < 60 Seconds
@@ -129,12 +125,6 @@ Renewables_Migration_Chapter7_Proof_Engine/
 | **Book Data Export**             | 7.4             | One-click CSV matching Appendix A |
 
 ---
-
-## Technical Integration Philosophy
-
-The codebase mirrors the same engineering standards the book demands of the grid: **modular, sovereign, and verifiable**. All simulations use the precise extended swing equation from Appendix A.9, with ΦMCP damping and the full AHP/AMP frameworks at the molecular level. No external API calls — full data sovereignty by design. Ready for live MCP connectors (Anthropic/Linux Foundation standard) to replace synthetic hydrogen data with real electrolyzer and storage telemetry.
-
-This is the **executable bridge** that proves the book’s blueprint has already turned the hydrogen mirage into sovereign molecular command.
 
 ---
 
